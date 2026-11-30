@@ -23,6 +23,7 @@ ACCESO A SERVIDORES
 SD 172.16.40.10 - Seniatso2026 - USER k8s
 
 PDI 172.17.17.242 - Seniatso2026--. / root lCoPr1b504lXU21Z
+
 --------------------------------------------------------------
 
 ACCESO APP TRZ 172.17.16.182
@@ -44,7 +45,7 @@ tail -fn 100 /home/oas/scp.log
 
 oas
 
------------------------------------------------------------------
+--------------------------------------------------------------
 
 SERVIDOR DRS
 
@@ -55,7 +56,8 @@ crontab -l
 Restaurar OAS
 
 Pegar /root/recupera_oas.sh
-------------------------------------------------------------------
+
+--------------------------------------------------------------
 
 EN EL SERVIDOR DE LA DB CYGNUS
 
@@ -63,7 +65,7 @@ lsnrctl status (listener control)
 
 (VERIFICAR PARA QUE ES ESTO)
 
---------------------------------------------------------------------
+--------------------------------------------------------------
 
 (comando para verificar latencia de los OAS a CYGNUS)
 
@@ -75,7 +77,8 @@ comando opmn para visualizar contenedores en stop,down,init:
 
 watch -n1 'opmnctl status -l | grep -ie OC4J | grep -iv home | grep -v Alive | awk '\''{print $3, $7}'\'''
 
--------------------------------------------------------------------
+--------------------------------------------------------------
+
 (Ruta para subir un OC4J en especifico)
 
 /oracle/oas/1013/j2ee/OC4J_NOMBRE_CONTENEDOR/config 
@@ -86,7 +89,7 @@ cat server.xml (eliminar los caracteres de la ultima linea)
 
 opmnctl startproc process-type=OC4J_NOMBRE_CONTENEDOR 
 
-------------------------------------------------------------------
+--------------------------------------------------------------
 
 Control de cambio (guardar en el NAS)
 
@@ -98,20 +101,20 @@ Pegar el .jar en el directorio y verificar el mismo
 
 ls -ltra
 
------------------------------------------------------------------
+--------------------------------------------------------------
 
 Credenciales del cluster QA usuario root
 
 export KUBECONFIG=/etc/kubernetes/admin.conf
 
-----------------------------------------------------------------
+--------------------------------------------------------------
 
 URL de servicio declaracion grafana
 
 http://10.156.80.115:3000/d/qfavsgcbdnheytsvsn/31da8b5?orgId=1&from=now-15m&to=now&timezone=browser&refresh=30s
 
 
-------------------------------------------------------------------
+--------------------------------------------------------------
 
 Plataforma De Internet
 
@@ -128,7 +131,7 @@ SERVICIOS:
 - PDI Plaza Venezuela.
 - Pentaho Inteligencia Fiscal. 172.16.56.10
 
----------------------------------------------------------------------
+--------------------------------------------------------------
 
 Apagar todos los servicios de SD comando
 
@@ -144,7 +147,11 @@ PARA REINICIAR UN SOLO POD
 
 kubectl delete pod <nombre-del-pod> -n servicios-declaracion
 
------------------------------------------------------------------------
+Para bajar un pod directo del MOBAXTERM
+
+kubectl delete pod nombredelpod-5465144654cvb4f4-gdf4 -n servicios-declaracion 
+
+--------------------------------------------------------------
 
 Liberar espacio de disco al 100% CYGNUS
 
@@ -164,7 +171,7 @@ ps -fp 10028208
 
 kill -9 10028208
 
------------------------------------------------------------------------------------------
+--------------------------------------------------------------
 
 "Control de cambio ambiente de Calidad"
 
@@ -194,7 +201,7 @@ tail -n 50 /oracle/oas/1013/opmn/logs/*OC4J_CONSULTA*.log
 
 (VERIFICAR ESTOS LOGS)
 
-----------------------------------------------------------------
+--------------------------------------------------------------
 
 Comando para ver los discos
 
@@ -232,7 +239,7 @@ bc
 
 123456 - 457899
 
----------------------------------------------------------------
+--------------------------------------------------------------
 
 Vacias logs de los OAS 
 
