@@ -4,6 +4,14 @@ Dba#M4st3rñ
 
 -------------------------------------------------------------
 
+ACCESO A PLANKA
+
+Brian
+
+Seniat2026**
+
+-------------------------------------------------------------
+
 DIRECCION IP DE MI PC
 
 10.156.106.150
@@ -31,7 +39,8 @@ ACCESO APP TRZ 172.17.16.182
 ACCESP DB TRZ 172.17.32.82
 
 --------------------------------------------------------------
-Usuario Airflow
+
+USUARIO AIRFLOW
 
 admin admin
 
@@ -244,4 +253,12 @@ bc
 Vacias logs de los OAS 
 
 > nombre.log
+
+--------------------------------------------------------------
+
+RUTA PARA ENTRAR AL AMBIENTE DE CALIDAD EN EL GIT BASH
+
+~/k8s/calidad/deploys/servicios-declaracion
+
+--------------------------------------------------------------
 
