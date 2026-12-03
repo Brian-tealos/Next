@@ -20,9 +20,9 @@ DIRECCION IP DE MI PC
 
 ACCESO A CYGNUS_PROD TOAD
 
- BAANGULO
+BAANGULO
 
- *Baangulo--.
+*Baangulo--.
 
 --------------------------------------------------------------
 
@@ -121,7 +121,6 @@ export KUBECONFIG=/etc/kubernetes/admin.conf
 URL de servicio declaracion grafana
 
 http://10.156.80.115:3000/d/qfavsgcbdnheytsvsn/31da8b5?orgId=1&from=now-15m&to=now&timezone=browser&refresh=30s
-
 
 --------------------------------------------------------------
 
@@ -250,7 +249,7 @@ bc
 
 --------------------------------------------------------------
 
-Vacias logs de los OAS 
+Vacias logs de los OAS O CUALQUIER SERVICIO.
 
 > nombre.log
 
@@ -262,3 +261,15 @@ RUTA PARA ENTRAR AL AMBIENTE DE CALIDAD EN EL GIT BASH
 
 --------------------------------------------------------------
 
+VERIFICACION DE PAGOS A CYGNUS PROD
+
+Entrar al schema browser / ubicar bd SERVICE API
+
+Tabla - CONTROL_PROCESOS / campo "DATA"
+
+verficar la ultima hora y seleccionar "sysdate" luego "commit"
+
+--------------------------------------------------------------
+
+
+country roads
