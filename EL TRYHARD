@@ -16,6 +16,10 @@ DIRECCION IP DE MI PC
 
 10.156.106.150
 
+DIRECCON MAC DE MI PC
+
+E8
+
 ------------------------------------------------------------
 
 ACCESO A CYGNUS_PROD TOAD
@@ -26,6 +30,14 @@ BAANGULO
 
 --------------------------------------------------------------
 
+IP CLUSTER K8S SD
+
+172.16.17.7
+
+IP CLUSTER K8S SD PLAZA
+
+172.17.16.41
+--------------------------------------------------------------
 ACCESO A SERVIDORES
 
 SD 172.16.40.10 - Seniatso2026 - USER k8s
@@ -151,6 +163,14 @@ kubectl scale deployment --all --replicas=3 -n servicios-declaracion
 
 kubectl scale deployment --all --replicas=1 -n servicios-declaracion
 
+---------------------------------------------------------------
+
+BAJAR REPLICAS DE UN SOLO POD
+
+kubectl scale deployment notificaciones --replicas=0 -n servicios-declaracion
+
+kubectl scale deployment notificaciones --replicas=1 -n servicios-declaracion
+
 PARA REINICIAR UN SOLO POD
 
 kubectl delete pod <nombre-del-pod> -n servicios-declaracion
@@ -271,4 +291,16 @@ verficar la ultima hora y seleccionar "sysdate" luego "commit"
 
 --------------------------------------------------------------
 
+VER USUARIOS EN UN SERVIDOR
+
+cat /etc/passwd
+
+sudo passwd baangulo
+
+--------------------------------------------------------------
+
 country roads
+
+
+172.16.18.170
+
